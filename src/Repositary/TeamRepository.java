@@ -14,6 +14,7 @@ public class TeamRepository
 		team.setTeamName("Mumbai Indians");
 		team.setQualified(false);
 		team.setNrp(2.3f);
+		team.setShortname("MI");
 		
 		return team;
 		
@@ -41,6 +42,7 @@ public class TeamRepository
 		team2.setNrp(12f);
 		team2.setCoachName("virat");
 		team2.setCaptainName("Rajat");
+		team2.setShortname("RCB");
 		return team2;	
 	}
 	public static Team getTeamDetailsSrh() 
@@ -52,6 +54,7 @@ public class TeamRepository
 		team3.setNrp(12f);
 		team3.setCoachName("Nitish");
 		team3.setCaptainName("pat cummins");
+		team3.setShortname("SRH");
 		return team3;	
 	}
 	public static Team getTeamDetailsDC() 
@@ -75,6 +78,7 @@ public class TeamRepository
 		team5.setNrp(12f);
 		team5.setCoachName("Goyanka");
 		team5.setCaptainName("Rishab Pant");
+		team5.setShortname("LSG");
 		return team5;	
 	}
 	public static Team getTeamDetailsPks() 
@@ -86,6 +90,7 @@ public class TeamRepository
 		team6.setNrp(12f);
 		team6.setCoachName("Shreyash");
 		team6.setCaptainName("Shreyash");
+		team6.setShortname("PKS");
 		return team6;	
 	}
 	public static Team getTeamDetailsKkr() 
@@ -97,6 +102,7 @@ public class TeamRepository
 		team7.setNrp(12f);
 		team7.setCoachName("Ajinkya");
 		team7.setCaptainName("Ajinkya");
+		team7.setShortname("KKR");
 		return team7;	
 	}
 	public static Team getTeamDetailsGt() 
@@ -108,6 +114,7 @@ public class TeamRepository
 		team8.setNrp(12f);
 		team8.setCoachName("Shreyash");
 		team8.setCaptainName("Shubman gill");
+		team8.setShortname("GT");
 		return team8;	
 	}
 

@@ -8,7 +8,19 @@ public class Team
 	private String coachName;
 	private float nrp;
 	private boolean isQualified;
+	private String shortname;
 	
+	@Override
+	public String toString() {
+		return "Team [id=" + id + ", teamName=" + teamName + ", captainName=" + captainName + ", coachName=" + coachName
+				+ ", nrp=" + nrp + ", isQualified=" + isQualified + ", shortname=" + shortname + "]";
+	}
+	public String getShortname() {
+		return shortname;
+	}
+	public void setShortname(String shortname) {
+		this.shortname = shortname;
+	}
 	public int getId() {
 		return id;
 	}
